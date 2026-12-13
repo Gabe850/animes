@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Animes</string>
+
+    <string name="nav_home">Início</string>
+    <string name="nav_search">Buscar</string>
+    <string name="nav_favorites">Favoritos</string>
+
+    <string name="section_trending">Em alta</string>
+    <string name="section_season">Temporada atual</string>
+    <string name="section_popular">Mais populares</string>
+
+    <string name="error_loading">Não deu para carregar os animes.\n%1$s</string>
+    <string name="retry">Tentar de novo</string>
+
+    <string name="soon_search">A busca chega na próxima versão</string>
+    <string name="soon_favorites">Os favoritos chegam na próxima versão</string>
+</resources>
